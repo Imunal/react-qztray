@@ -1,3 +1,10 @@
+## [1.1.1](https://github.com/Imunal/react-qztray/compare/v1.1.0...v1.1.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** update qz-tray to 2.3.0 ([ef4e626](https://github.com/Imunal/react-qztray/commit/ef4e626ff62184a1153b3c3761d2d4a8e643f80e))
+
 # [1.1.0](https://github.com/Imunal/react-qztray/compare/v1.0.0...v1.1.0) (2026-07-28)
 
 ### Bug Fixes
