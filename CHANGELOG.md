@@ -1,3 +1,11 @@
+## [1.1.2](https://github.com/Imunal/react-qztray/compare/v1.1.1...v1.1.2) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** update dependencies ([0d499e9](https://github.com/Imunal/react-qztray/commit/0d499e935d4aa4fc87ca09de7f726de12bc74053))
+* **deps:** update dependencies ([d6c2e58](https://github.com/Imunal/react-qztray/commit/d6c2e582ba034e230763070462f27e961adb9611))
+
 ## [1.1.1](https://github.com/Imunal/react-qztray/compare/v1.1.0...v1.1.1) (2026-12-08)
 
 ### Bug Fixes
